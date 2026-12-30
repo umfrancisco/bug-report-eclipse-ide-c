@@ -1,7 +1,9 @@
 #### Bug report for Eclipse IDE C/C++
 
 ##### Eclipse IDE version
+
 | Property | Value |
+| :--- | :--- |
 | product-id | org.eclipse.epp.package.cpp.product |
 | bundle-id | org.eclipse.epp.package.cpp |
 | bundle-version | 4.42.0.20261203-0334 |
