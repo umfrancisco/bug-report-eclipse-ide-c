@@ -8,4 +8,7 @@
 - eclipse-cpp-2026-12-R-linux-gtk-x86_64
 
 ##### Demo Linux Mint
-![demo](./linux-mint-eclipse.gif)
+![demo](./docs/linux-mint-eclipse.gif)
+
+##### Demo Arch Linux
+![demo](./docs/archlinux-eclipse.gif)
