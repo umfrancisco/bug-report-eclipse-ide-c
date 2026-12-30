@@ -23,7 +23,7 @@ $(wildcard ../makefile.init) \
 $(wildcard ../makefile.targets) \
 
 
-BUILD_ARTIFACT_NAME := bug-report-eclipse-ide
+BUILD_ARTIFACT_NAME := demo
 BUILD_ARTIFACT_EXTENSION :=
 BUILD_ARTIFACT_PREFIX :=
 BUILD_ARTIFACT := $(BUILD_ARTIFACT_PREFIX)$(BUILD_ARTIFACT_NAME)$(if $(BUILD_ARTIFACT_EXTENSION),.$(BUILD_ARTIFACT_EXTENSION),)
@@ -34,19 +34,19 @@ BUILD_ARTIFACT := $(BUILD_ARTIFACT_PREFIX)$(BUILD_ARTIFACT_NAME)$(if $(BUILD_ART
 all: main-build
 
 # Main-build Target
-main-build: bug-report-eclipse-ide
+main-build: demo
 
 # Tool invocations
-bug-report-eclipse-ide: $(OBJS) $(USER_OBJS) makefile $(OPTIONAL_TOOL_DEPS)
+demo: $(OBJS) $(USER_OBJS) makefile $(OPTIONAL_TOOL_DEPS)
 	@echo 'Building target: $@'
 	@echo 'Invoking: GCC C Linker'
-	gcc  -o "bug-report-eclipse-ide" $(OBJS) $(USER_OBJS) $(LIBS)
+	gcc  -o "demo" $(OBJS) $(USER_OBJS) $(LIBS)
 	@echo 'Finished building target: $@'
 	@echo ' '
 
 # Other Targets
 clean:
-	-$(RM) bug-report-eclipse-ide
+	-$(RM) demo
 	-@echo ' '
 
 .PHONY: all clean dependents main-build
