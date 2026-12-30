@@ -6,3 +6,6 @@
 
 ##### Eclipse IDE version
 - eclipse-cpp-2026-12-R-linux-gtk-x86_64
+
+##### Demo Linux Mint
+![demo](./linux-mint-eclipse.gif)
