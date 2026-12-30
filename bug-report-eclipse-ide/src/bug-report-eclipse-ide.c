@@ -31,5 +31,13 @@ int main(void) {
 	
 	User* temp7 = malloc(sizeof(User));
 	struct User* temp8 = temp7->link; // Ctrl+Space here: show suggestions
+
+	Node* temp9 = malloc(sizeof(Node));
+	Node* temp10;
+	temp10->next; // Ctl+Space here: show suggestions
+
+	User* temp11 = malloc(sizeof(User));
+	User* temp12;
+	temp12->name; // Ctl+Space here: show suggestions
 	return EXIT_SUCCESS;
 }
