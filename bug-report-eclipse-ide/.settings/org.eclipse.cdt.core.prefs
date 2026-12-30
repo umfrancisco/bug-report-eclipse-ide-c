@@ -1,0 +1,14 @@
+doxygen/doxygen_new_line_after_brief=true
+doxygen/doxygen_use_brief_tag=false
+doxygen/doxygen_use_javadoc_tags=true
+doxygen/doxygen_use_pre_tag=false
+doxygen/doxygen_use_structural_commands=false
+eclipse.preferences.version=1
+environment/project/cdt.managedbuild.toolchain.gnu.base.1983475149/CWD/delimiter=\:
+environment/project/cdt.managedbuild.toolchain.gnu.base.1983475149/CWD/operation=replace
+environment/project/cdt.managedbuild.toolchain.gnu.base.1983475149/CWD/value=/home/francisco/Documents/workspaces/workspace-testing-bug/bug-report-eclipse-ide/Debug
+environment/project/cdt.managedbuild.toolchain.gnu.base.1983475149/PWD/delimiter=\:
+environment/project/cdt.managedbuild.toolchain.gnu.base.1983475149/PWD/operation=replace
+environment/project/cdt.managedbuild.toolchain.gnu.base.1983475149/PWD/value=/home/francisco/Documents/workspaces/workspace-testing-bug/bug-report-eclipse-ide/Debug
+environment/project/cdt.managedbuild.toolchain.gnu.base.1983475149/append=true
+environment/project/cdt.managedbuild.toolchain.gnu.base.1983475149/appendContributed=true
