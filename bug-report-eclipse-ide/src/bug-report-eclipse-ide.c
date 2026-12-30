@@ -24,20 +24,20 @@ int main(void) {
 	Node* temp2 = temp1->next; // Ctrl+Space here: no suggestions
 	
 	Node* temp3 = malloc(sizeof(Node));
-	struct Node* temp4 = temp3->next;
+	struct Node* temp4 = temp3->next; // Ctrl+Space here: show suggestions
 	
 	User* temp5 = malloc(sizeof(User));
-	User* temp6 = temp5->link; // Ctrl+Space here: no suggestions
+	User* temp6 = temp5->name; // Ctrl+Space here: no suggestions
 	
 	User* temp7 = malloc(sizeof(User));
-	struct User* temp8 = temp7->name;
+	struct User* temp8 = temp7->name; // Ctrl+Space here: show suggestions
 
 	Node* temp9 = malloc(sizeof(Node));
 	Node* temp10;
-	temp10->next;
+	temp10->next; // Ctrl+Space here: show suggestions
 
 	User* temp11 = malloc(sizeof(User));
 	User* temp12;
-	temp12->name;
+	temp12->name; // Ctrl+Space here: show suggestions
 	return EXIT_SUCCESS;
 }
